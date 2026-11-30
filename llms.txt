@@ -18,6 +18,7 @@ The launch and onboarding dates above are targets, not assertions of general ava
 - Contact: https://jengara.ai/contact/
 
 ## Research and insights
+- Weights are not enough to audit a model: https://jengara.ai/insights/weights-are-not-enough-to-audit-a-model/
 - The transformer queue now sets the AI schedule: https://jengara.ai/insights/the-transformer-queue-now-sets-the-ai-schedule/
 - An agent without a budget will spend one: https://jengara.ai/insights/an-agent-without-a-budget-will-spend-one/
 - The frontier model is a teacher now: https://jengara.ai/insights/the-frontier-model-is-a-teacher-now/
