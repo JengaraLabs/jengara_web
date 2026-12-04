@@ -18,6 +18,7 @@ The launch and onboarding dates above are targets, not assertions of general ava
 - Contact: https://jengara.ai/contact/
 
 ## Research and insights
+- Copper has run out of road for AI clusters: https://jengara.ai/insights/copper-has-run-out-of-road-for-ai-clusters/
 - Did the user ask for this action: https://jengara.ai/insights/did-the-user-ask-for-this-action/
 - Weights are not enough to audit a model: https://jengara.ai/insights/weights-are-not-enough-to-audit-a-model/
 - The transformer queue now sets the AI schedule: https://jengara.ai/insights/the-transformer-queue-now-sets-the-ai-schedule/
