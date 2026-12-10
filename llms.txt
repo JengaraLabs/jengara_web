@@ -18,6 +18,7 @@ The launch and onboarding dates above are targets, not assertions of general ava
 - Contact: https://jengara.ai/contact/
 
 ## Research and insights
+- No single site will carry AI compute: https://jengara.ai/insights/no-single-site-will-carry-ai-compute/
 - An agent evaluation expires in five weeks: https://jengara.ai/insights/an-agent-evaluation-expires-in-five-weeks/
 - Open weights now come from the cloud seller: https://jengara.ai/insights/open-weights-now-come-from-the-cloud-seller/
 - Copper has run out of road for AI clusters: https://jengara.ai/insights/copper-has-run-out-of-road-for-ai-clusters/
